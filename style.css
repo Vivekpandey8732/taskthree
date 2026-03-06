@@ -1,0 +1,33 @@
+body{
+    background-color:burlywood;
+
+}
+.head{
+    color: darkblue;
+    
+
+}
+#bglime{
+    background-color: lime;
+}
+#red{
+    color: red;
+}
+p{
+    color: white;
+
+}
+#para{
+    color: green;
+}
+.secpara{
+    color: black;
+    font-size: 25px;
+}
+span{
+    color: blue;
+}
+li{
+    font-family: cursive;
+    
+}
